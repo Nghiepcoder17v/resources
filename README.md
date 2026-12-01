@@ -17,7 +17,7 @@ Kho tài nguyên cá nhân: danh sách font, hình nền và các file dùng chu
 - File cá nhân hoặc riêng tư (giấy tờ, ảnh cá nhân, khóa, mật khẩu) **không** để ở đây.
 - Mỗi file ảnh nên dưới 5 MB. GitHub từ chối file trên 100 MB.
 
-## Dùng ảnh nền làm nền VS Code
+## Dùng ảnh nền làm nền VS Code hoặc NightTab.
 
 Link trực tiếp tới ảnh có dạng:
 
